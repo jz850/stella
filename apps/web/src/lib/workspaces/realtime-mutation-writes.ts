@@ -1219,6 +1219,27 @@ export const RESOURCE_MUTATION_WRITES = {
       route: "/saved-time-narratives/:id",
     },
   ],
+  submitTimeEntries: [
+    {
+      type: "handler-route",
+      method: "POST",
+      route: "/time-entries/me/submissions",
+    },
+  ],
+  approveTimeEntries: [
+    {
+      type: "handler-route",
+      method: "POST",
+      route: "/time-entries/approve",
+    },
+  ],
+  returnTimeEntries: [
+    {
+      type: "handler-route",
+      method: "POST",
+      route: "/time-entries/approval-queue/return",
+    },
+  ],
   createTimeEntry: [
     {
       type: "handler-route",
