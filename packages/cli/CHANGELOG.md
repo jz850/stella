@@ -1,5 +1,13 @@
 # @stll/cli
 
+## 9.15.1
+
+### Patch Changes
+
+- [#12198](https://github.com/stella/stella/pull/12198) [`bae3165`](https://github.com/stella/stella/commit/bae31659311d315c1ade6770f84cc7e4b3a09bdc) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `library import` leaves the edition label out when neither the flags nor the files state one.
+
+- [#12203](https://github.com/stella/stella/pull/12203) [`ef0e6b3`](https://github.com/stella/stella/commit/ef0e6b3f85fc83bcda6ce4e21106f8a4f609870e) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Clarify that `search_case_law` requires `queries` or `provision`.
+
 ## 9.15.0
 
 ### Minor Changes
